@@ -113,13 +113,11 @@ set(MODULE_SRC
         src/modules/misc/ScriptingModule.cpp
         src/modules/misc/soundboard.cpp
         src/modules/misc/watermark.cpp
-        src/modules/ssb/timescale.cpp
-)
-set(SSB_SRC
-        src/ssb/actk_bypass.cpp
+        src/modules/misc/timescale.cpp
 )
 set(HOOKS_SRC
         src/hooks/libc/open.cpp
+        src/hooks/game/actk_bypass.cpp
 )
 
 # --- backend: внутренний (JNI/Dex) или внешний (Zygisk + EGL) ---
@@ -148,7 +146,6 @@ add_library(${MODULE_NAME} SHARED
         ${BACKEND_SRC}
         stb_image_impl.cpp
         ${CORE_SRC}
-        ${SSB_SRC}
         ${IL2CPP_SRC}
         ${NET_SRC}
         ${ACCOUNT_SRC}
