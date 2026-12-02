@@ -118,7 +118,6 @@ set(MODULE_SRC
 set(HOOKS_SRC
         src/hooks/libc/open.cpp
         src/hooks/game/actk_bypass.cpp
-        src/hooks/game/frame_tick.cpp
 )
 
 # --- backend: внутренний (JNI/Dex) или внешний (Zygisk + EGL) ---

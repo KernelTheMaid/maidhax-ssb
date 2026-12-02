@@ -95,6 +95,8 @@ void imguiFrame() {
     ImGui_ImplOpenGL3_NewFrame();
     ImGui::NewFrame();
 
+    ModuleRegistry::get().tickAll();
+
     account::updateAvatarTexture();
 
     ModuleRegistry::get().drawAll(ImGui::GetBackgroundDrawList());
