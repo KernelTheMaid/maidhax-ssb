@@ -9,6 +9,7 @@ public:
 
     void onTick() override;
     void onRender() override;
+    void onDisable() override;
 
 private:
     float scale_ = 1.0f;
