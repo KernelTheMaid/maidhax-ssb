@@ -58,6 +58,7 @@ constexpr DWORD WHD_StopDetection           = 0x1e9be5c;
 constexpr DWORD WHD_Detect                  = 0x1e9c3a4;
 
 // UnityEngine.Time
-constexpr DWORD Time_set_timeScale          = 0x444a03c;
+constexpr DWORD Time_get_deltaTime            = 0x4449eec;
+constexpr DWORD Time_set_timeScale            = 0x444a03c;
 
 } // namespace offsets

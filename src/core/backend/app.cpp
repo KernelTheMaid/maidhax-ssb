@@ -1,5 +1,4 @@
 #include "core/backend/app.hpp"
-#include "core/module_registry.hpp"
 
 #include <pthread.h>
 #include <unistd.h>
@@ -97,8 +96,6 @@ void imguiFrame() {
     ImGui::NewFrame();
 
     account::updateAvatarTexture();
-
-    ModuleRegistry::get().tickAll();
 
     ModuleRegistry::get().drawAll(ImGui::GetBackgroundDrawList());
     script::renderFrame(ImGui::GetBackgroundDrawList());
